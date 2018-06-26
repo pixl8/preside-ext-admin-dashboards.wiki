@@ -13,7 +13,10 @@ box install preside-ext-admin-dashboards
 Admin dashboards are made up of "widgets" that a user can configure to show stats, summaries, etc. To render a dashboard, you can use the `renderAdminDashboard()` helper, providing an _arbitrary but unique_ dashboard ID that identifies a unique dashboard:
 
 ```
-#renderAdminDashboard( dashboardId="mainAdminDashboard", widgets=[ "latestNews", "topStories", "yourTasks" ] )#
+#renderAdminDashboard( 
+      dashboardId = "mainAdminDashboard"
+    , widgets     = [ "latestNews", "topStories", "yourTasks" ]
+)#
 ```
 
 ## Creating dashboard widgets
