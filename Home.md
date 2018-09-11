@@ -27,15 +27,15 @@ An admin dashboard widget is created in three parts; a handler for rendering a w
 For example, if you had a widget called `latestNews`, you would have the following files:
 
 ```
-/i18n/admin/admindashboards/widgets/latestNews.properties
-/forms/admin/admindashboards/widgets/latestNews.xml
-/handlers/admin/admindashboards/widgets/LatestNews.cfc
+/i18n/admin/admindashboards/widget/latestNews.properties
+/forms/admin/admindashboards/widget/latestNews.xml
+/handlers/admin/admindashboards/widget/LatestNews.cfc
 ```
 
 And they might look like this:
 
 ```
-// /i18n/admin/admindashboards/widgets/latestNews.properties
+// /i18n/admin/admindashboards/widget/latestNews.properties
 title=Latest news
 description=See below for latest news articles for you to read.
 iconClass=fa-newspaper orange
@@ -44,7 +44,7 @@ field.category.title=Category
 ```
 
 ```
-// /forms/admin/admindashboards/widgets/latestNews.xml
+// /forms/admin/admindashboards/widget/latestNews.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <form i18nBaseUri="admin.admindashboards.widget.latestNews:">
 	<tab id="default">
@@ -56,7 +56,7 @@ field.category.title=Category
 ```
 
 ```
-// /handlers/admin/admindashboards/widgets/LatestNews.cfc
+// /handlers/admin/admindashboards/widget/LatestNews.cfc
 component {
 
 
